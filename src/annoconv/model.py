@@ -87,7 +87,7 @@ def write_classes(classes: list[str], path: str | Path) -> None:
     Path(path).write_text("".join(f"{c}\n" for c in classes), encoding="utf-8")
 
 
-def clean_number(value: float, ndigits: int = 4) -> int | float:
+def clean_number(value: float, ndigits: int = 2) -> int | float:
     """Round ``value`` for output, returning an ``int`` when it is integral."""
     rounded = round(float(value), ndigits)
     return int(rounded) if rounded.is_integer() else rounded

@@ -77,13 +77,14 @@ def to_dict(dataset: Dataset) -> dict:
             {"id": image_id, "file_name": img.file_name, "width": img.width, "height": img.height}
         )
         for b in img.boxes:
+            bbox = [clean_number(v) for v in (b.xmin, b.ymin, b.width, b.height)]
             annotations.append(
                 {
                     "id": ann_id,
                     "image_id": image_id,
                     "category_id": b.class_id + 1,
-                    "bbox": [clean_number(v) for v in (b.xmin, b.ymin, b.width, b.height)],
-                    "area": clean_number(b.area),
+                    "bbox": bbox,
+                    "area": clean_number(max(bbox[2], 0) * max(bbox[3], 0)),
                     "iscrowd": 0,
                 }
             )

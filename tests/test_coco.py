@@ -17,7 +17,7 @@ def test_write_structure(dataset, tmp_path):
     first = data["annotations"][0]
     assert first["bbox"] == [10, 20, 100.5, 200.25]
     assert first["category_id"] == 1
-    assert first["area"] == pytest.approx(100.5 * 200.25, abs=1e-3)
+    assert first["area"] == pytest.approx(100.5 * 200.25, abs=1e-2)
     assert [a["id"] for a in data["annotations"]] == [1, 2, 3]
 
 

@@ -1,0 +1,119 @@
+{
+  "images": [
+    {
+      "id": 1,
+      "file_name": "shapes_01.png",
+      "width": 320,
+      "height": 240
+    },
+    {
+      "id": 2,
+      "file_name": "shapes_02.png",
+      "width": 256,
+      "height": 192
+    },
+    {
+      "id": 3,
+      "file_name": "shapes_03.png",
+      "width": 200,
+      "height": 200
+    }
+  ],
+  "annotations": [
+    {
+      "id": 1,
+      "image_id": 1,
+      "category_id": 1,
+      "bbox": [
+        20,
+        30,
+        100,
+        100
+      ],
+      "area": 10000,
+      "iscrowd": 0
+    },
+    {
+      "id": 2,
+      "image_id": 1,
+      "category_id": 2,
+      "bbox": [
+        180,
+        100,
+        120,
+        120
+      ],
+      "area": 14400,
+      "iscrowd": 0
+    },
+    {
+      "id": 3,
+      "image_id": 2,
+      "category_id": 3,
+      "bbox": [
+        40,
+        20,
+        160,
+        140
+      ],
+      "area": 22400,
+      "iscrowd": 0
+    },
+    {
+      "id": 4,
+      "image_id": 2,
+      "category_id": 1,
+      "bbox": [
+        190,
+        120,
+        56,
+        56
+      ],
+      "area": 3136,
+      "iscrowd": 0
+    },
+    {
+      "id": 5,
+      "image_id": 2,
+      "category_id": 2,
+      "bbox": [
+        8,
+        140,
+        40,
+        40
+      ],
+      "area": 1600,
+      "iscrowd": 0
+    },
+    {
+      "id": 6,
+      "image_id": 3,
+      "category_id": 2,
+      "bbox": [
+        50,
+        50,
+        100,
+        100
+      ],
+      "area": 10000,
+      "iscrowd": 0
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "circle",
+      "supercategory": "none"
+    },
+    {
+      "id": 2,
+      "name": "square",
+      "supercategory": "none"
+    },
+    {
+      "id": 3,
+      "name": "triangle",
+      "supercategory": "none"
+    }
+  ]
+}
