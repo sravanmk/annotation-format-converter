@@ -85,3 +85,22 @@ def read_classes(path: str | Path) -> list[str]:
 
 def write_classes(classes: list[str], path: str | Path) -> None:
     Path(path).write_text("".join(f"{c}\n" for c in classes), encoding="utf-8")
+
+
+def clean_number(value: float, ndigits: int = 4) -> int | float:
+    """Round ``value`` for output, returning an ``int`` when it is integral."""
+    rounded = round(float(value), ndigits)
+    return int(rounded) if rounded.is_integer() else rounded
+
+
+def resolve_class(name: str, classes: list[str], fixed: bool) -> int:
+    """Map a class name to its index, appending it when ``classes`` is not fixed.
+
+    Returns ``-1`` for a name that is missing from a fixed class list.
+    """
+    if name in classes:
+        return classes.index(name)
+    if fixed:
+        return -1
+    classes.append(name)
+    return len(classes) - 1
